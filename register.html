@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة إبداع للتصميم الرقمي | إنشاء حساب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">منصة <span>إبداع</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="login.html">تسجيل الدخول</a></li>
+            <li><a href="register.html" class="active">إنشاء حساب</a></li>
+        </ul>
+    </nav>
+
+    <main class="auth-wrapper">
+        <section class="form-box">
+            <h1>إنشاء حساب جديد</h1>
+            <p class="subtitle">انضمي إلينا وابدئي رحلتك في تعلم التصميم الرقمي.</p>
+            <form action="login.html" method="get">
+                <div class="form-group">
+                    <label for="fullname">الاسم الكامل</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="أدخلي اسمك الكامل" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">كلمة المرور</label>
+                    <input type="password" id="reg-password" name="password" placeholder="اختاري كلمة مرور" autocomplete="new-password" minlength="8" required>
+                    <small class="field-hint">يجب أن تتكون كلمة المرور من 8 أحرف على الأقل.</small>
+                </div>
+                <button type="submit" class="btn">إنشاء الحساب</button>
+            </form>
+            <p class="form-switch">لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>مشروع مادة: تصميم رقمي | إعداد الطالبة: رغد عمر الحسن</p>
+        <p>جميع الحقوق محفوظة © 2026 منصة إبداع</p>
+    </footer>
+</body>
+</html>
